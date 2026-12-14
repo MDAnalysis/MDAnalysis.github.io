@@ -109,7 +109,7 @@ less useful as a way for new contributors to gain and build trust---it's easier
 for the developers to tell an LLM to solve the issue than to review someone
 else's LLM-based contribution. Solving "hard issues" is also not
 straightforward---if a problem is complicated, then solution is likely also
-contributed, and requires specific expertise. If this expertise is not visible,
+complicated, and requires specific expertise. If this expertise is not visible,
 then again it's easier for a developer to work on the problem by themselves.
 
 
