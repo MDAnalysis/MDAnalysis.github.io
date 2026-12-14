@@ -93,7 +93,7 @@ now that code can be quickly generated, the balance has shifted completely, and
 traditional contribution review has become untenable. 
 
 As a project we have made the choice to **have human developers be the stewards
-of the project** and we therefore do not intend to outsource code review to AI
+of the project** and we therefore do not intend to outsource code review solely to AI
 models, which might help us keep pace with contributions. Even so, our goal
 would not be to try and incorporate all new code. We have been judicious in the
 past to not take on too much technical debt and we continue to do so and keep
