@@ -58,7 +58,7 @@ adjustments that make our code work better in their workflow or visualization
 tool. In the past, these interactions were ultimately evaluated by the quantity
 of high-quality code that was produced in this interaction.
 
-The speed with which current genAI/LLM tools can generate reasonably looking
+The speed with which current generative and agentic AI tools can generate reasonably looking
 code and text has made it very difficult to productively maintain such
 interactions with new contributors. If contributions of code are just put in
 front of reviewers and discussions are only piped into an LLM, while the
