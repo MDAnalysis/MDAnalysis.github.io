@@ -81,7 +81,7 @@ do not overwhelm each other with demands. We trust that we are all endeavoring
 to be good stewards of our code bases and that we share common values to
 further the project.
 
-New contributors have not owned this level of trust. We do not know their
+New contributors have not earned this level of trust. We do not know their
 motivation for contributing code and if it will be worth our time engaging more
 deeply. 
 
