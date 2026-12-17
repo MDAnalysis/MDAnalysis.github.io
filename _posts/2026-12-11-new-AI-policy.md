@@ -73,7 +73,7 @@ intellectually involved is not.
 ## The issue of trust
 
 The question of trust emerged as the key problem: The developers of the project
-trust each other to use AI responsibly We know that **we understand and own the
+trust each other to use AI responsibly. We know that **we understand and own the
 code that we are contributing** and that **we are responsible for our
 contribution**, no matter how it was created.  We trust each other to "do our
 homework" and check our own contributions to lighten everybody else's load. We
