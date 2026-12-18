@@ -94,9 +94,9 @@ traditional contribution review has become untenable.
 
 As a project we have made the choice to **have human developers be the stewards
 of the project** and we therefore do not intend to outsource code review solely to AI
-models, which might help us keep pace with contributions. Even so, our goal
+models, which some might suggest as a solution to keep pace with contributions. Even so, our goal
 would not be to try and incorporate all new code. We have been judicious in the
-past to not take on too much technical debt and we continue to do so and keep
+past to not take on too much technical debt and we will continue to do so and keep
 the code base human-maintainable.
 
 In short, in order to decide if we want to dedicate time to interacting with a
@@ -108,8 +108,8 @@ We recognize that the traditional "easy PR" for a trivial problem has become
 less useful as a way for new contributors to gain and build trust---it's easier
 for the developers to tell an LLM to solve the issue than to review someone
 else's LLM-based contribution. Solving "hard issues" is also not
-straightforward---if a problem is complicated, then solution is likely also
-complicated, and requires specific expertise. If this expertise is not visible,
+straightforward---if a problem is complicated, then a solution is likely also
+complicated and multifaceted, and requires specific expertise. If this expertise is not visible,
 then again it's easier for a developer to work on the problem by themselves.
 
 
@@ -117,7 +117,7 @@ then again it's easier for a developer to work on the problem by themselves.
 ## Handling contributions
 
 New contributors need to understand that they will no longer be judged by the
-code that the contribute.
+code that they contribute.
 
 Instead, relevant expertise, relevant discussions, broader engagement across
 the project, interactions at meetings, ... will make new contributors stand
@@ -140,14 +140,25 @@ quality interactions. We will review this policy periodically.
 
 ## Further Reading
 
+We found the following articles useful while considering our policy and how we want to use AI tools in our project:
+
 * UK Institute for Research Software: [New guide: Responsible Use of AI in
   Research
   Software](https://www.software.ac.uk/news/new-guide-responsible-use-ai-research-software)
-* Ten simple rules for AI-assisted Coding in Science https://arxiv.org/abs/2510.22254
+* Ten simple rules for AI-assisted Coding in Science [arXiv:2510.22254](https://arxiv.org/abs/2510.22254)
 * [Better Code, Better Science](https://bettercode-book.org/) , Russel A
   Poldrack (see Chapter 5 [Coding with
   AI](https://bettercode-book.org/book-ai-coding-assistants.html) )
 
+
+## Last words
+
+We know that many other projects have similar discussions as we have in MDAnalysis.
+The landscape is changing rapidly and we will adapt, including periodic reviews of our policies and approaches.
+In all of these changes, we will always keep in mind that MDAnalysis is not just software but really a community.
+And we intend to keep fostering this community.
+
+— MDAnalysis [Core Developers][@MDAnalysis/coredevs]
 
 
 
@@ -157,3 +168,4 @@ quality interactions. We will review this policy periodically.
 [funding]: {{ site.baseurl }}/pages/funding
 [GSoC]: {{ site.baseurl }}/pages/funding/#google
 [team]: {{ site.baseurl }}/team
+[@mdanalysis/coredevs]: {{ site.baseurl }}/pages/governance/#mdanalysis-core-developers
