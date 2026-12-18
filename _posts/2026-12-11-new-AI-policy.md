@@ -1,7 +1,7 @@
 ---
 layout: post
 title: AI Policy 2.0
-date: 2026-12-11
+date: 2026-12-21
 ---
 
 As of 2026-12-05, MDAnalysis has an updated [AI Policy 2.0][] 🤖. The big change
