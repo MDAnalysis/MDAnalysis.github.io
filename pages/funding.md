@@ -34,7 +34,7 @@ tax adviser or the IRS about your particular tax situation.
 
 <a href="https://chanzuckerberg.com/"><img src="{{ site.images }}/Os4science.png" title="Open Source for Science Fund (OS4S)" alt="Open Source for Science Fund" style="display: inline; float: right; height: 4em; margin: 0 0.5em" /></a>
 
-MDAnalysis has been supported by the [Open Source for the Life Sciences][OS4LS] (OS4LS) program of the [Open Source for Science Fund][OS4S] fund, a multi-donor fund established by Renaissance Philanthropy [Renaissance Philanthropy][].
+MDAnalysis has been supported by the [Open Source for the Life Sciences][OS4LS] (OS4LS) program of the [Open Source for Science][OS4S] fund, a multi-donor fund established by Renaissance Philanthropy [Renaissance Philanthropy][].
 
 - OS4LS, OS4LS-188 (**2026**): [MDAnalysis: AI-Ready Molecular Simulation Workflows](https://os4science.org/grant/mdanalysis-ai-ready-molecular-simulation-workflows/) (**Personnel**: @IAlibay (co-PI), @arliss-NF, @jennaswa, @micaela-matta (co-PI), @orbeckst (PI), @tylerjereddy (co-PI)) also see our [OS4LS blog post]({{ site.baseurl }}/{% post_url 2026-11-30-OS4LS-grant %})
 
